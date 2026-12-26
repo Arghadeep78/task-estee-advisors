@@ -571,3 +571,190 @@ button {
 .table-scroll::-webkit-scrollbar-corner {
   background: #fff;
 }
+
+@media (max-width: 900px) {
+  .page {
+    padding: 12px;
+  }
+  .empty-row span {
+    width: calc(100vw - 70px);
+  }
+  .header-right {
+    gap: 14px;
+  }
+  .toolbar {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --w-symbol: 94px;
+    --w-company: 86px;
+    --table-min: 920px;
+    --pad-x: 12px;
+    --cell-pad: 9px 6px;
+    --fs-body: 12px;
+    --fs-head: 11px;
+  }
+
+  .page {
+    padding: 0;
+  }
+  .card {
+    border-radius: 0;
+    box-shadow: none;
+    min-height: 100vh;
+  }
+
+  .header {
+    height: 52px;
+    padding: 0 6px 0 12px;
+  }
+  .brand {
+    gap: 8px;
+  }
+  .logo {
+    width: 24px;
+    height: 22px;
+  }
+  .brand h1 {
+    font-size: 16px;
+  }
+  .header-right {
+    gap: 8px;
+    font-size: 12px;
+  }
+  .status {
+    gap: 5px;
+  }
+  .status-dot {
+    width: 7px;
+    height: 7px;
+  }
+  .clock-date,
+  .divider {
+    display: none;
+  }
+  .icon-btn {
+    margin-left: 0;
+    width: 30px;
+    height: 30px;
+  }
+  .icon-btn svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .toolbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+    padding: 10px var(--pad-x);
+  }
+  .toolbar-label {
+    font-size: 12px;
+  }
+  .select {
+    width: 100%;
+  }
+  .select-control {
+    min-height: 34px;
+    padding: 4px 8px 4px 5px;
+    border-radius: 10px;
+  }
+  .chip {
+    height: 24px;
+    font-size: 11px;
+    gap: 5px;
+    padding: 0 7px 0 9px;
+    border-radius: 12px;
+  }
+  .chip-remove svg {
+    width: 10px;
+    height: 10px;
+  }
+  .chevron {
+    width: 16px;
+    height: 16px;
+  }
+  .placeholder {
+    font-size: 12px;
+    line-height: 24px;
+  }
+  .select-search input,
+  .select-options li {
+    font-size: 12px;
+  }
+  .select-options {
+    max-height: 50vh;
+  }
+  .opt-symbol {
+    min-width: 90px;
+  }
+
+  .w-ltp {
+    width: 72px;
+  }
+  .w-change {
+    width: 72px;
+  }
+  .w-chg {
+    width: 70px;
+  }
+  .w-high {
+    width: 78px;
+  }
+  .w-low {
+    width: 78px;
+  }
+  .w-volume {
+    width: 58px;
+  }
+  .w-high52 {
+    width: 78px;
+  }
+  .w-low52 {
+    width: 78px;
+  }
+  .w-open {
+    width: 78px;
+  }
+  .w-prevClose {
+    width: 78px;
+  }
+
+  .market-table thead th {
+    height: 40px;
+  }
+  .market-table td,
+  .market-table th {
+    line-height: 16px;
+  }
+  .c-company {
+    font-size: 11px;
+  }
+  .th-inner {
+    padding-right: 0;
+  }
+  .sort-icon {
+    width: 7px;
+    height: 10px;
+  }
+  .arrow {
+    font-size: 8px;
+    margin-right: 3px;
+    vertical-align: 1px;
+  }
+  .table-scroll {
+    max-height: calc(100vh - 170px);
+    margin-bottom: 12px;
+    border-radius: 10px;
+  }
+  .table-scroll::-webkit-scrollbar-track {
+    margin: 0 8px;
+  }
+  .empty-row span {
+    width: calc(100vw - 26px);
+  }
+}

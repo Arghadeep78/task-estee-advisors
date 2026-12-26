@@ -1,4 +1,5 @@
 import { memo, useEffect, useMemo, useRef, useState } from "react";
+import { useMediaQuery } from "../lib/useMediaQuery";
 import type { StockInfo } from "../types";
 import { ChevronDown, CloseIcon } from "./icons";
 
@@ -16,7 +17,8 @@ export const StockSelect = memo(function StockSelect({
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
   const rootRef = useRef<HTMLDivElement>(null);
-  const maxChips = 3;
+  const compact = useMediaQuery("(max-width: 640px)");
+  const maxChips = compact ? 2 : 3;
 
   const selectedSet = useMemo(() => new Set(selected), [selected]);
   const filtered = useMemo(() => {
@@ -92,7 +94,7 @@ export const StockSelect = memo(function StockSelect({
         <div className="select-menu">
           <div className="select-search">
             <input
-              autoFocus
+              autoFocus={!compact}
               placeholder="Search symbol or company"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
